@@ -5,7 +5,7 @@ Systems Analyst and Back-End Developer.
 ## Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,php,nodejs,express,mongodb,postgres,git,azure,docker,linux,postman&perline=12" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=python,django,php,nodejs,postgres,git,azure,docker,linux,postman,wordpress&perline=12" alt="Tech stack" />
 </p>
 
 ## My GitHub
